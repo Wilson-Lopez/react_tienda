@@ -1,0 +1,115 @@
+/* 🎨 index.css - Diseño final KeStore */
+
+/* Fondo general */
+body {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Carrusel */
+.carousel-item img {
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Cards del catálogo */
+.card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Botones de filtro */
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-warning,
+.btn-outline-info,
+.btn-outline-danger {
+  border-width: 2px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+.btn-outline-primary:hover,
+.btn-outline-success:hover,
+.btn-outline-warning:hover,
+.btn-outline-info:hover,
+.btn-outline-danger:hover {
+  color: white;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulario de búsqueda */
+form input {
+  border-radius: 10px;
+  border: 2px solid #dee2e6;
+  padding: 10px 15px;
+  font-size: 15px;
+}
+form input:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+/* Título principal */
+h1.fw-bold.text-primary {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Footer opcional */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  border-top: 1px solid #ddd;
+  background-color: #f9f9f9;
+}
+/* 📱 Estilos responsivos para mantener cards alineadas */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.card img {
+  transition: transform 0.2s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+/* Evita que el botón se mueva en pantallas pequeñas */
+.btn.w-100 {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 15px;
+  }
+}
